@@ -1,0 +1,17 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+*secret*
+
+# Local build and editor artifacts
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated export contains customer-name records; the simulator's source data stays in app.js
+outputs/bakustore_sales_april_clean.csv
